@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شكر وتقدير | تيم النخبة - جامعة الجزيرة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --uog-blue: #0d47a1; /* لون أكاديمي رصين */
+            --gold: #c5a059;
+            --light-gray: #f8f9fa;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--light-gray);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .thank-you-card {
+            background: white;
+            width: 90%;
+            max-width: 600px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-top: 8px solid var(--uog-blue);
+            overflow: hidden;
+            text-align: center;
+            padding: 40px 20px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header h2 {
+            color: var(--uog-blue);
+            font-weight: 900;
+            margin-bottom: 5px;
+        }
+
+        .header h4 {
+            color: var(--gold);
+            margin: 0;
+            font-weight: 700;
+        }
+
+        .content {
+            margin: 30px 0;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .awareness-banner {
+            background-color: #fff4e5;
+            border-right: 5px solid #ff9800;
+            padding: 15px;
+            margin: 25px 0;
+            border-radius: 8px;
+            text-align: right;
+        }
+
+        .awareness-banner h5 {
+            margin: 0 0 5px 0;
+            color: #e65100;
+            font-weight: 900;
+        }
+
+        .footer-info {
+            font-size: 13px;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .btn-home {
+            background-color: var(--uog-blue);
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-home:hover {
+            background-color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+<div class="thank-you-card">
+    <div class="header">
+        <h2>شكر وتقدير</h2>
+        <h4>تيم سايبر سكيورتي (النخبة)</h4>
+    </div>
+
+    <div class="content">
+        <p>يتقدم تيم <b>النخبة</b> بكامل الشكر والعرفان للحضور الكريم على تفاعلهم ومشاركتهم الفعالة في جلسات التوعية بالأسبوع الثقافي العلمي.</p>
+        <p>كانت مشاركتكم هي حجر الزاوية في نجاح هذه الفعالية، ونتمنى أن تكون التجارب التي خضناها اليوم درساً عملياً في الحماية الرقمية.</p>
+
+        <div class="awareness-banner">
+            <h5>💡 ومضة أمنية من النخبة:</h5>
+            <p style="margin: 0; font-size: 14px;">
+                "الأمان الرقمي لا يبدأ بالبرامج، بل يبدأ بوعيك. لا تكن الضحية القادمة لروابط الجوائز الوهمية.. فكّر قبل أن تنقر!"
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-info">
+        <p>تحت إشراف: <b>رابطة طلاب الكلية - المكتب الأكاديمي</b></p>
+        <p>كلية العلوم الرياضية والحاسوب | جامعة الجزيرة</p>
+        <p>© 2026</p>
+    </div>
+
+    <a href="#" class="btn-home">العودة للرئيسية</a>
+</div>
+
+</body>
+</html>
